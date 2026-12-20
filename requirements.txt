@@ -1,0 +1,8 @@
+torch>=2.3
+transformers>=4.45
+peft>=0.12
+datasets>=2.20
+sentence-transformers>=3.0
+bitsandbytes>=0.43; platform_system == "Linux"
+accelerate>=0.33
+matplotlib>=3.8
